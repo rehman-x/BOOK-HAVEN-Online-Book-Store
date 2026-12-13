@@ -1,0 +1,33 @@
+BOOK HAVEN BUILD CHECK
+Target standard: C++17
+Compiler: /usr/bin/g++
+Command: /usr/bin/g++ -std=c++17 -Wall -Wextra -pedantic /mnt/data/BOOK_HAVEN/source/main.cpp -o /mnt/data/BOOK_HAVEN/BOOK_HAVEN
+Compile exit code: 0
+STDOUT:
+(none)
+STDERR:
+(none)
+Smoke test: create account -> logout -> exit
+Smoke test exit code: 0
+Detected generated five-digit ID: 87480
+Output tail:
+11. Logout
+Select an option: Logged out.
+
+1. Create New Account
+2. Login Existing Account
+3. Exit
+Select an option: Thank you. Goodbye!
+Overall: COMPILE SUCCESS
+
+
+Integration test (performed after compilation):
+- Test flow: create account, add 2 copies of Book ID 1001, confirm checkout, view purchase history, logout, exit.
+- Generated Customer ID: 52117
+- First run exit code: 0
+- Verified: receipt printed, total displayed, customer and purchase files created.
+- Restart test: logged in using the same ID and viewed saved purchase history.
+- Second run exit code: 0
+- Verified after restart: customer name and purchased title were present.
+- Result: PASS for this integration flow.
+- Note: This does not mean every manual test in Testing_Checklist.txt has been executed.

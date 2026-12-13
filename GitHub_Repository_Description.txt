@@ -1,0 +1,1 @@
+BOOK HAVEN is a C++17 console-based online book store management semester project featuring customer accounts, book catalogue search, shopping cart, demo checkout, receipts, purchase history and recommendations.

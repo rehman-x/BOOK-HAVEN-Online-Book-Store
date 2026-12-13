@@ -1,0 +1,13 @@
+We are pleased to present BOOK HAVEN – an Online Book Store Management System developed in C++ as our CSC-113 Computer Programming semester project at Bahria University Islamabad Campus.
+
+BOOK HAVEN is a console-based application that lets customers create accounts, browse 42 books across 14 categories, search by title or author, manage a shopping cart, complete a demo checkout, view purchase history, and receive book recommendations.
+
+Through this project, we practiced C++ structures, vectors, functions, pointers, loops, conditional statements, file handling, searching, input validation, and random number generation.
+
+Team:
+• Abdul Rehman Kashif
+• Hasan Raza
+
+We contributed equally and learned how to organize a practical menu-driven C++ application.
+
+#BookHaven #CPlusPlus #CppProgramming #ComputerProgramming #UniversityProject #BahriaUniversity #Programming

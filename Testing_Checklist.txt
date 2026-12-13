@@ -1,0 +1,26 @@
+BOOK HAVEN – TESTING CHECKLIST
+Mark a test complete only after running it.
+
+ID | Test | Steps | Expected result
+T01 | Account creation | Create account with full name | Account saved and customer menu opens
+T02 | Customer ID | Create two accounts | Unique five-digit IDs are generated
+T03 | Valid login | Restart and enter saved ID | Correct customer logs in
+T04 | Invalid login | Enter unused ID | Not-found message; program remains usable
+T05 | Book browsing | View all books | 42 books display with required fields
+T06 | Category browsing | Select a category | Three books in that category display
+T07 | Title search | Search known title or partial title | Matching books display
+T08 | Author search | Search known author | Matching books display
+T09 | Add to cart | Add valid ID and quantity | Item is added
+T10 | Remove item | Remove a cart book ID | Item is removed
+T11 | Quantity validation | Try zero, negative, text and excessive quantity | Invalid entries are rejected
+T12 | Checkout | Add books and confirm | Purchase saved and receipt printed
+T13 | Insufficient stock | Try quantity above stock | Quantity rejected; no overselling
+T14 | Receipt | Confirm demo order | ID, date, books, quantities, prices and total display
+T15 | Purchase history | Complete order and view history | Saved purchase lines display
+T16 | Recommendations | Buy a book and view suggestions | In-stock books from latest category appear
+T17 | New customer suggestions | Use account with no history | Starter suggestions display
+T18 | File persistence | Create account/order, restart | Account and purchase records reload
+T19 | Logout | Select Logout | Cart clears and start menu returns
+T20 | Exit | Select Exit | Program exits normally
+
+Build and smoke-test evidence is in Build_Check.txt. The rest of these are manual test cases and are not automatically marked as passed.
